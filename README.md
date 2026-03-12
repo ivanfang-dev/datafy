@@ -15,8 +15,9 @@ Datafy is a web application that allows users to log and analyze their Spotify l
 
 ## Prerequisites
 - Node.js
-- Spotify developer account
-- Spotify application created in the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard)
+- Spotify developer account (for.env credentials)
+- Spotify application created in the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard) (for.env credentials)
+- MongoDB database (for.env credentials)
 
 ## Installation
 1. Clone the repository
